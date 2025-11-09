@@ -1,0 +1,75 @@
+{
+  "profiles": [
+    {
+      "id": "ctic",
+      "displayName": "CTIC Capital",
+      "companyType": "ctic",
+      "email": "contact@ctic-capital.com",
+      "phone": "+1-312-000-0000",
+      "bio": "唯一的 IBD。Biopharma/Healthcare 跨境交易与许可合作。",
+      "wechat": "",
+      "linkedin": ""
+    },
+    {
+      "id": "buyerA",
+      "displayName": "BuyerA Fund",
+      "companyType": "buy",
+      "email": "deal@buyera.vc",
+      "phone": "+1-415-111-1111",
+      "bio": "Buy-side：早期/成长期，重点 GLP-1、代谢、数智医疗。",
+      "wechat": "",
+      "linkedin": ""
+    },
+    {
+      "id": "buyerB",
+      "displayName": "BuyerB Healthcare",
+      "companyType": "buy",
+      "email": "invest@buyerb.com",
+      "phone": "+1-617-222-2222",
+      "bio": "Buy-side：肿瘤/眼科/罕见病；A–B 轮为主。",
+      "wechat": "",
+      "linkedin": ""
+    },
+    {
+      "id": "sellerA",
+      "displayName": "SellerA Biotech",
+      "companyType": "sell",
+      "email": "founder@sellera.bio",
+      "phone": "+86-21-3333-3333",
+      "bio": "Sell-side：眼科缓释植入，pre-clinical，寻求合作/许可。",
+      "wechat": "",
+      "linkedin": ""
+    }
+  ],
+  "posts": [
+    {
+      "id": "p1",
+      "authorId": "buyerA",
+      "title": "Looking for GLP-1 obesity combo",
+      "content": "Seed-A；metabolic；GLP-1；RW adherence；US/EU",
+      "createdAt": "2025-11-02T09:00:00Z"
+    },
+    {
+      "id": "p2",
+      "authorId": "sellerA",
+      "title": "Ophthalmology sustained-release implant",
+      "content": "Pre-clinical；ophthalmology device；drug-device combo；IND-enabling",
+      "createdAt": "2025-11-03T08:30:00Z"
+    },
+    {
+      "id": "p3",
+      "authorId": "buyerB",
+      "title": "Diagnostics roll-up ideas",
+      "content": "diagnostics；CRO；revenue>$10m；US/EU",
+      "createdAt": "2025-11-04T10:10:00Z"
+    },
+    {
+      "id": "p4",
+      "authorId": "ctic",
+      "title": "CTIC Deal Screening 周报（Demo）",
+      "content": "本周热点：GLP-1 辅助依从性、眼科缓释、罕见病基因疗法。",
+      "createdAt": "2025-11-05T12:00:00Z"
+    }
+  ],
+  "companies": []
+}
